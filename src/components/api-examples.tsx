@@ -56,7 +56,7 @@ export default function ApiExamples({
   -H ${authorizationHeader} \\
   -H "Accept: text/event-stream" \\
   --data-urlencode "seq_num=0" \\
-  "https://${process.env.NEXT_PUBLIC_S2_BASIN}.b.aws.s2.dev/v1/streams/${encodeURIComponent(streamName)}/records"`}
+  "https://${process.env.NEXT_PUBLIC_S2_BASIN}.b.s2.dev/v1/streams/${encodeURIComponent(streamName)}/records"`}
         />
       )}
     </div>
